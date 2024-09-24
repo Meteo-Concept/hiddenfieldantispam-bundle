@@ -60,7 +60,7 @@ class FormTypeHiddenFieldAntispamExtension extends AbstractTypeExtension
     /**
      * Adds the listener to the form to check the antispam field when the form is submitted
      */
-    public function buildForm(FormBuilderInterface $builder, array $options)
+    public function buildForm(FormBuilderInterface $builder, array $options): void
     {
         if (!$options['hidden_field_antispam_enabled']) {
             return;
@@ -79,7 +79,7 @@ class FormTypeHiddenFieldAntispamExtension extends AbstractTypeExtension
     /**
      * Adds the hidden antispam field to the root form view
      */
-    public function finishView(FormView $view, FormInterface $form, array $options)
+    public function finishView(FormView $view, FormInterface $form, array $options): void
     {
         if ($options['hidden_field_antispam_enabled'] && !$view->parent && $options['compound']) {
             $factory = $form->getConfig()->getFormFactory();
@@ -93,7 +93,7 @@ class FormTypeHiddenFieldAntispamExtension extends AbstractTypeExtension
     /**
      * {@inheritdoc}
      */
-    public function configureOptions(OptionsResolver $resolver)
+    public function configureOptions(OptionsResolver $resolver): void
     {
         $resolver->setDefaults([
             'hidden_field_antispam_enabled' => $this->enabled,

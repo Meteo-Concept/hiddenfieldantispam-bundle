@@ -4,18 +4,18 @@
     "type": "symfony-bundle",
     "require": {
         "php": "^7.4|^8.0",
-        "symfony/config": "~5.4|~6.0",
-        "symfony/form": "~5.4|~6.0"
+        "symfony/config": "~5.4|~6.4",
+        "symfony/form": "~5.4|~6.4"
     },
     "require-dev": {
-        "symfony/phpunit-bridge": "^5.3|^6.0",
+        "symfony/phpunit-bridge": "^5.4|^6.4",
         "nyholm/symfony-bundle-test": "1.x-dev",
         "matthiasnoback/symfony-dependency-injection-test": "^4.3",
         "symfony/panther": "^1.1|^2.0",
-        "symfony/browser-kit": "^5.3|^6.0",
-        "symfony/css-selector": "^5.3|^6.0",
-        "symfony/framework-bundle": "^5.3|^6.0",
-        "symfony/twig-bundle": "^5.3|^6.0"
+        "symfony/browser-kit": "^5.4|^6.4",
+        "symfony/css-selector": "^5.4|^6.4",
+        "symfony/framework-bundle": "^5.4|^6.4",
+        "symfony/twig-bundle": "^5.4|^6.4"
     },
     "license": "MIT",
     "authors": [
